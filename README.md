@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=220&section=header&text=Backend%20Engineer&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Architecture%20%26%20Product%20Engineering&descSize=18&descAlignY=57&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:1E3A8A,100:2563EB&amp;height=220&amp;section=header&amp;text=Backend%20Engineer&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=35&amp;desc=Software%20Architecture%20and%20Product%20Engineering&amp;descSize=18&amp;descAlignY=57&amp;animation=fadeIn" alt="Profile Banner"/>
 
 <a href="https://github.com/koboolean">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=64748B&center=true&vCenter=true&width=800&lines=Understand+the+Problem.;Design+the+Structure.;Build+for+the+Future." alt="Development Philosophy"/>

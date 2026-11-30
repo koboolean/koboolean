@@ -485,15 +485,8 @@ flowchart LR
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=koboolean&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=8"/>
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=koboolean&amp;layout=compact&amp;theme=default&amp;hide_border=true&amp;langs_count=8" alt="Top Languages"/>
-</picture>
-
-<br>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=koboolean&amp;theme=github-dark-blue&amp;hide_border=true"/>
-  <img width="70%" src="https://streak-stats.demolab.com?user=koboolean&amp;theme=default&amp;hide_border=true" alt="GitHub Contribution Streak"/>
+  <img width="49%" src="https://streak-stats.demolab.com?user=koboolean&amp;theme=default&amp;hide_border=true" alt="GitHub Contribution Streak"/>
 </picture>
 
 </div>

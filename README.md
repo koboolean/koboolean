@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:1E3A8A,100:2563EB&amp;height=220&amp;section=header&amp;text=Backend%20Engineer&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=35&amp;desc=Software%20Architecture%20and%20Product%20Engineering&amp;descSize=18&amp;descAlignY=57&amp;animation=fadeIn" alt="Profile Banner"/>
 
 <a href="https://github.com/koboolean">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&amp;weight=500&amp;size=18&amp;duration=4000&amp;pause=1500&amp;color=64748B&amp;center=true&amp;vCenter=true&amp;width=1000&amp;lines=문제의+본질을+이해합니다.+(Understand+the+Problem.);더+나은+구조를+설계합니다.+(Design+the+Structure.);지속+가능한+소프트웨어를+만듭니다.+(Build+for+the+Future.)" alt="Development Philosophy"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Noto+Sans+KR&amp;weight=500&amp;size=18&amp;duration=4000&amp;pause=1500&amp;color=64748B&amp;center=true&amp;vCenter=true&amp;width=1000&amp;lines=%EB%AC%B8%EC%A0%9C%EC%9D%98+%EB%B3%B8%EC%A7%88%EC%9D%84+%EC%9D%B4%ED%95%B4%ED%95%A9%EB%8B%88%EB%8B%A4.+%28Understand+the+Problem.%29;%EB%8D%94+%EB%82%98%EC%9D%80+%EA%B5%AC%EC%A1%B0%EB%A5%BC+%EC%84%A4%EA%B3%84%ED%95%A9%EB%8B%88%EB%8B%A4.+%28Design+the+Structure.%29;%EC%A7%80%EC%86%8D+%EA%B0%80%EB%8A%A5%ED%95%9C+%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EB%A5%BC+%EB%A7%8C%EB%93%AD%EB%8B%88%EB%8B%A4.+%28Build+for+the+Future.%29" alt="Development Philosophy"/>
 </a>
 
 <p>
@@ -13,7 +13,6 @@
 </p>
 
 </div>
-
 ---
 
 ## About Me

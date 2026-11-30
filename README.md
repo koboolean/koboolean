@@ -7,23 +7,26 @@
 </a>
 
 <p>
-  <img src="https://img.shields.io/badge/Backend_Engineering-0F172A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Software_Architecture-1E40AF?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Product_Engineering-0369A1?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Backend_Engineering-0F172A?style=flat-square" alt="Backend Engineering"/>
+  <img src="https://img.shields.io/badge/Software_Architecture-1E40AF?style=flat-square" alt="Software Architecture"/>
+  <img src="https://img.shields.io/badge/Product_Engineering-0369A1?style=flat-square" alt="Product Engineering"/>
 </p>
 
 </div>
+
 ---
 
 ## About Me
 
 Java와 Spring을 중심으로 **소프트웨어 아키텍처를 설계하고 서비스를 구현하는 백엔드 개발자**입니다.
 
-단순히 요구사항에 맞춰 기능을 구현하기보다, 어떤 문제를 해결해야 하는지, 왜 이러한 구조가 필요한지, 어떻게 지속적으로 발전시킬 수 있는지를 고민하며 개발합니다.
+기업 및 공공 시스템 개발을 경험하며 애플리케이션 아키텍처, 데이터베이스 설계, 시스템 연계, 인증 및 권한 관리, 배치 처리 등 다양한 백엔드 개발 업무를 수행해 왔습니다.
+
+단순히 요구사항에 맞춰 기능을 구현하기보다, **어떤 문제를 해결해야 하는지, 왜 이러한 구조가 필요한지, 어떻게 지속적으로 발전시킬 수 있는지**를 고민하며 개발합니다.
 
 아이디어를 코드로 옮기는 데 그치지 않고 **기획 → 설계 → 개발 → 배포 → 운영 → 개선**까지 직접 경험하며, 유지보수성과 확장성을 갖춘 소프트웨어를 만드는 것을 중요하게 생각합니다.
 
-현재는 백엔드 개발 경험을 바탕으로 AI 인프라, 데이터 엔지니어링, 소프트웨어 아키텍처 분야의 독립적인 소프트웨어 제품을 설계하고 개발하고 있습니다.
+현재는 실무 경험을 바탕으로 소프트웨어 아키텍처, 데이터 엔지니어링, AI 인프라 및 개발 생산성 분야의 독립적인 소프트웨어 제품을 설계하고 개발하고 있습니다.
 
 <div align="center">
 
@@ -35,81 +38,6 @@ Java와 Spring을 중심으로 **소프트웨어 아키텍처를 설계하고 �
 
 ---
 
-## Current Projects
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-<h3>InfraMesh</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/Open_Source-2563EB?style=flat-square"/>
-</p>
-
-<strong>Distributed AI Inference Infrastructure</strong>
-
-<p>
-다양한 컴퓨팅 자원과 AI Runtime을 연결하는 분산 AI 추론 인프라 플랫폼입니다.
-</p>
-
-<p>
-  <code>Distributed Systems</code>
-  <code>AI Infrastructure</code>
-</p>
-
-<a href="https://github.com/InfraMeshLabs">GitHub Organization</a>
-
-</td>
-<td width="33%" valign="top">
-
-<h3>Lexorma</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/Enterprise_Software-059669?style=flat-square"/>
-</p>
-
-<strong>Enterprise Data Standards &amp; Modeling</strong>
-
-<p>
-데이터 모델링, 데이터 표준화 및 메타데이터 관리를 통합하는 기업용 소프트웨어입니다.
-</p>
-
-<p>
-  <code>Data Modeling</code>
-  <code>Metadata Management</code>
-</p>
-
-<a href="https://github.com/Lexorma">Product Overview</a>
-
-</td>
-<td width="33%" valign="top">
-
-<h3>Formetry</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/B2B_SaaS-7C3AED?style=flat-square"/>
-</p>
-
-<strong>Visual Architecture &amp; Specification</strong>
-
-<p>
-소프트웨어 아키텍처와 기술 설계 정보를 구조화하고 구현 명세로 연결하기 위해 개발 중인 SaaS 플랫폼입니다.
-</p>
-
-<p>
-  <code>Software Architecture</code>
-  <code>Specification Engineering</code>
-</p>
-
-<a href="https://github.com/Formetry-ai">Product Overview</a>
-
-</td>
-</tr>
-</table>
-
----
-
 ## Engineering Focus
 
 ```mermaid
@@ -118,21 +46,16 @@ flowchart TB
 
     A --> B["Backend Engineering"]
     A --> C["Software Architecture"]
-    A --> D["Data Engineering"]
-    A --> E["AI & Infrastructure"]
-
-    B --> F["API & Domain Design"]
-    C --> G["System Design"]
-    D --> H["Data Modeling"]
-    E --> I["Distributed Systems"]
+    A --> D["Distributed Systems"]
+    A --> E["Data Engineering"]
+    A --> F["AI Engineering"]
+    A --> G["Product Engineering"]
 
     classDef root fill:#0F172A,stroke:#334155,color:#FFFFFF
     classDef domain fill:#1E3A8A,stroke:#2563EB,color:#FFFFFF
-    classDef focus fill:#334155,stroke:#64748B,color:#FFFFFF
 
     class A root
-    class B,C,D,E domain
-    class F,G,H,I focus
+    class B,C,D,E,F,G domain
 ```
 
 | Engineering Domain | Focus |
@@ -148,9 +71,116 @@ flowchart TB
 
 ---
 
+## Current Projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<h3>InfraMesh</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/AI_Infrastructure-2563EB?style=flat-square" alt="AI Infrastructure"/>
+</p>
+
+<strong>Distributed AI Inference Infrastructure</strong>
+
+<p>
+다양한 컴퓨팅 자원과 AI Runtime을 연결하여 AI 추론 요청을 분산 처리하는 인프라 플랫폼입니다.
+</p>
+
+<p>
+  <code>Distributed Systems</code>
+  <code>AI Infrastructure</code>
+</p>
+
+<a href="https://github.com/InfraMeshLabs">GitHub Organization</a>
+
+</td>
+<td width="33%" valign="top">
+
+<h3>Lexorma</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/Data_Engineering-059669?style=flat-square" alt="Data Engineering"/>
+</p>
+
+<strong>Enterprise Data Standards &amp; Modeling</strong>
+
+<p>
+데이터 모델링, 데이터 표준화 및 메타데이터 관리를 통합하는 데이터 엔지니어링 플랫폼입니다.
+</p>
+
+<p>
+  <code>Data Modeling</code>
+  <code>Metadata Management</code>
+</p>
+
+<a href="https://github.com/Lexorma">GitHub Organization</a>
+
+</td>
+<td width="33%" valign="top">
+
+<h3>Formetry</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/B2B_SaaS-7C3AED?style=flat-square" alt="B2B SaaS"/>
+</p>
+
+<strong>Visual Architecture &amp; Specification</strong>
+
+<p>
+소프트웨어 아키텍처와 기술 설계 정보를 구조화하고 구현 명세로 연결하기 위해 개발 중인 SaaS 플랫폼입니다.
+</p>
+
+<p>
+  <code>Software Architecture</code>
+  <code>Specification Engineering</code>
+</p>
+
+<a href="https://github.com/Formetry-ai">GitHub Organization</a>
+
+</td>
+</tr>
+</table>
+
+---
+
 ## Previous Projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+<h3>Moti</h3>
+
+<strong>Personalized Travel &amp; Planning Platform</strong>
+
+<p>
+  <img src="https://img.shields.io/badge/Service-Previously_Operated-2563EB?style=flat-square" alt="Previously Operated"/>
+  <img src="https://img.shields.io/badge/Redevelopment-Planned-D97706?style=flat-square" alt="Redevelopment Planned"/>
+</p>
+
+사용자 선호도를 기반으로 여행지를 추천하고 여행 일정을 구성하는 여행 플랫폼입니다.
+
+서비스 기획부터 백엔드 개발, 데이터베이스 설계, AWS 인프라 구축, 웹 및 Android / iOS 앱 출시와 운영까지 직접 수행했습니다.
+
+서비스의 개발과 출시뿐 아니라 운영 과정에서 발생하는 문제, 인프라 비용 관리, 서비스 종료에 따른 리소스 정리까지 경험하며 소프트웨어 제품의 전체 생명주기에 대한 이해를 넓혔습니다.
+
+<p>
+  <code>Service Architecture</code>
+  <code>Backend Engineering</code>
+  <code>Cloud Infrastructure</code>
+  <code>Web &amp; Mobile</code>
+  <code>Service Operations</code>
+</p>
+
+<p>
+  <a href="https://github.com/moti-service">GitHub Organization</a>
+</p>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -159,12 +189,20 @@ flowchart TB
 <strong>Developer Productivity &amp; Automation Tool</strong>
 
 <p>
-  <img src="https://img.shields.io/badge/Maintenance-Ended-64748B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Maintenance-Ended-64748B?style=flat-square" alt="Maintenance Ended"/>
 </p>
 
 데이터 사전과 규칙 기반 명명법을 활용하여 메소드·함수 네이밍, 설계 문서 작성 및 테스트 시나리오 구성을 지원하는 개발 생산성 도구입니다.
 
-개발 경험을 바탕으로 후속 기업용 소프트웨어 제품인 Lexorma로 개발 방향을 확장했습니다.
+반복적인 개발 작업을 줄이고 일관된 개발 산출물을 생성하기 위한 규칙 기반 자동화 구조를 설계했습니다.
+
+개발 경험을 바탕으로 후속 데이터 엔지니어링 플랫폼인 Lexorma로 개발 방향을 확장했습니다.
+
+<p>
+  <code>Developer Productivity</code>
+  <code>Rule-Based Automation</code>
+  <code>Data Dictionary</code>
+</p>
 
 <p>
   <a href="https://github.com/meta-gen">GitHub</a>
@@ -175,55 +213,23 @@ flowchart TB
 </td>
 <td width="50%" valign="top">
 
-<h3>운결</h3>
-
-<strong>AI-Powered Personal Insight Platform</strong>
-
-<p>
-  <img src="https://img.shields.io/badge/Development-Ended-64748B?style=flat-square"/>
-</p>
-
-Spring AI와 Spring Batch를 활용하여 일별 운세 데이터를 생성하고 축적하며, 사용자 기록을 기반으로 개인 맞춤형 인사이트를 제공하기 위해 개발한 서비스입니다.
-
-<p>
-  <a href="https://github.com/ungyeol-log">GitHub</a>
-</p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>Moti</h3>
-
-<strong>Personalized Travel &amp; Planning Platform</strong>
-
-<p>
-  <img src="https://img.shields.io/badge/Redevelopment-Planned-D97706?style=flat-square"/>
-</p>
-
-사용자 선호도를 기반으로 여행지를 추천하고 여행 일정을 구성하는 여행 플랫폼입니다.
-
-서비스 기획부터 백엔드 개발, AWS 인프라 구축, 웹 및 Android / iOS 앱 출시와 운영까지 직접 수행했습니다.
-
-<p>
-  <a href="https://github.com/moti-service">GitHub</a>
-</p>
-
-</td>
-<td width="50%" valign="top">
-
 <h3>CV-FIT</h3>
 
 <strong>Resume &amp; Portfolio Management</strong>
 
 <p>
-  <img src="https://img.shields.io/badge/Previous_Project-64748B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Previous_Project-64748B?style=flat-square" alt="Previous Project"/>
 </p>
 
 React와 Spring Boot를 활용하여 이력서와 포트폴리오 정보를 체계적으로 관리하기 위해 개발한 웹 서비스입니다.
 
-사용자 및 이력서 중심의 도메인 모델과 REST API를 설계하고 구현했습니다.
+사용자 및 이력서 중심의 도메인 모델을 설계하고 REST API를 구현했으며, 프론트엔드와 백엔드 간 데이터 연동 구조를 구성했습니다.
+
+<p>
+  <code>Domain Modeling</code>
+  <code>REST API</code>
+  <code>Web Application</code>
+</p>
 
 <p>
   <a href="https://github.com/kobooleans/resume-project">GitHub</a>
@@ -234,32 +240,52 @@ React와 Spring Boot를 활용하여 이력서와 포트폴리오 정보를 체�
 <tr>
 <td width="50%" valign="top">
 
-<h3>SOLT</h3>
+<h3>운결</h3>
 
-<strong>Travel Application for Solo Travelers</strong>
+<strong>AI-Powered Personal Insight Platform</strong>
 
 <p>
-  <img src="https://img.shields.io/badge/Previous_Project-64748B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Development-Ended-64748B?style=flat-square" alt="Development Ended"/>
 </p>
 
-Flutter 및 Firebase를 활용하여 나홀로 여행자를 위한 여행 추천 기능과 모바일 사용자 경험을 구현한 애플리케이션입니다.
+Spring AI와 Spring Batch를 활용하여 일별 운세 데이터를 생성하고 축적하며, 사용자 기록을 기반으로 개인 맞춤형 인사이트를 제공하기 위해 개발한 서비스입니다.
+
+AI 요청 및 응답 처리, 일별 데이터 생성과 적재, 사용자 기록 관리 등 AI 기반 데이터 처리 구조를 설계하고 구현했습니다.
 
 <p>
-  <a href="https://github.com/koboolean/chang_2nd_main_project">GitHub</a>
+  <code>Spring AI</code>
+  <code>Spring Batch</code>
+  <code>Data Processing</code>
+</p>
+
+<p>
+  <a href="https://github.com/ungyeol-log">GitHub</a>
 </p>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>Continuous Exploration</h3>
+<h3>SOLT</h3>
 
-<strong>Research, Design &amp; Development</strong>
+<strong>Travel Application for Solo Travelers</strong>
 
 <p>
-  <img src="https://img.shields.io/badge/Engineering-Ongoing-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Previous_Project-64748B?style=flat-square" alt="Previous Project"/>
 </p>
 
-소프트웨어 아키텍처, 분산 시스템, 데이터 엔지니어링, AI 인프라 및 개발 생산성 분야의 문제를 탐구하며 새로운 제품과 기술을 연구하고 있습니다.
+Flutter 및 Firebase를 활용하여 나홀로 여행자를 위한 여행 추천 기능과 모바일 사용자 경험을 구현한 애플리케이션입니다.
+
+모바일 환경에서의 사용자 인터페이스와 여행 추천 기능을 개발하며 모바일 애플리케이션의 구조와 데이터 연동을 경험했습니다.
+
+<p>
+  <code>Flutter</code>
+  <code>Firebase</code>
+  <code>Mobile Application</code>
+</p>
+
+<p>
+  <a href="https://github.com/koboolean/chang_2nd_main_project">GitHub</a>
+</p>
 
 </td>
 </tr>
@@ -287,9 +313,9 @@ Flutter 및 Firebase를 활용하여 나홀로 여행자를 위한 여행 추천
 
 기능 구현에 앞서 해결하려는 문제와 요구사항을 이해합니다.
 
-<h3>Architecture First</h3>
+<h3>Thoughtful Architecture</h3>
 
-시스템의 구조, 역할, 책임 및 변경 가능성을 먼저 고려합니다.
+시스템의 구조, 역할, 책임 및 변경 가능성을 고려하며 설계의 목적과 근거를 중요하게 생각합니다.
 
 <h3>Separation of Concerns</h3>
 
@@ -327,9 +353,16 @@ flowchart LR
     A["Understand"] --> B["Design"]
     B --> C["Implement"]
     C --> D["Validate"]
-    D --> E["Operate"]
-    E --> F["Improve"]
-    F --> A
+    D --> E["Deploy"]
+    E --> F["Operate"]
+    F --> G["Improve"]
+    G --> A
+
+    classDef primary fill:#1E3A8A,stroke:#2563EB,color:#FFFFFF
+    classDef secondary fill:#334155,stroke:#64748B,color:#FFFFFF
+
+    class A,B primary
+    class C,D,E,F,G secondary
 ```
 
 ---
@@ -480,7 +513,7 @@ flowchart LR
 
 <div align="center">
 
-<strong>Understand the Problem. Design the Structure. Build for the Future.</strong>
+<strong>Understand the Problem. Design with Purpose. Build for the Future.</strong>
 
 <p>
   <em>Designing systems. Building products. Continuously improving.</em>

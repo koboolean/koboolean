@@ -71,6 +71,7 @@ flowchart TB
 
 ---
 
+<!--
 ## Current Projects
 
 <table>
@@ -146,6 +147,8 @@ flowchart TB
 
 ---
 
+-->
+
 ## Previous Projects
 
 <table>
@@ -196,7 +199,9 @@ flowchart TB
 
 반복적인 개발 작업을 줄이고 일관된 개발 산출물을 생성하기 위한 규칙 기반 자동화 구조를 설계했습니다.
 
+<!--
 개발 경험을 바탕으로 후속 데이터 엔지니어링 플랫폼인 Lexorma로 개발 방향을 확장했습니다.
+-->
 
 <p>
   <code>Developer Productivity</code>
